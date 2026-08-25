@@ -1,0 +1,203 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Cinzel:wght@400;500;600;700;800&family=Rozha+One&family=Yatra+One&display=swap');
+
+:root {
+  /* 1. Main UI Global Theme (Imperial Scarlet Red & Warm Pearl Gold) */
+  --bg-scarlet: #4A0E17;
+  --bg-crimson-night: #2D080E;
+  --text-pearl-gold: #F4E8C1;
+  --border-regal-gold: #D4AF37;
+  --card-surface-scarlet: #631726;
+
+  /* 2. Floating Movable Jewellery Stage Theme (Pastel Yellow & Warm Amber) */
+  --bg-cornsilk: #FFF8DC;
+  --bg-pastel-yellow: #FFF3B0;
+  --text-amber-espresso: #3A2A14;
+  --accent-marigold: #E09F3E;
+
+  /* 3. Premium Latest Arrivals Theme (Orchid Amethyst & Misty Amethyst) */
+  --bg-royal-plum: #3B1B32;
+  --card-orchid-amethyst: #5C2D4E;
+  --card-misty-amethyst: #8E5B77;
+  --glow-amethyst-frost: #D8A4BF;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #4A0E17;
+  color: #F4E8C1;
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  overflow-x: hidden;
+  margin: 0;
+  padding: 0;
+}
+
+/* Custom Luxury Gold Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #2D080E;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #D4AF37 0%, #631726 100%);
+  border-radius: 4px;
+  border: 1px solid rgba(244, 232, 193, 0.25);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, #FFF3B0 0%, #D4AF37 100%);
+}
+
+/* Typography classes */
+.font-serif-luxury {
+  font-family: 'Cormorant Garamond', 'Playfair Display', Georgia, serif;
+}
+
+.font-sans-luxury {
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+.font-cinzel {
+  font-family: 'Cinzel', serif;
+}
+
+.font-devanagari {
+  font-family: 'Rozha One', 'Yatra One', 'Cormorant Garamond', serif;
+}
+
+/* Multi-Zone Glassmorphism Surfaces */
+.glass-scarlet {
+  background: rgba(99, 23, 38, 0.72);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(212, 175, 55, 0.35);
+}
+
+.glass-scarlet-deep {
+  background: rgba(45, 8, 14, 0.85);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(212, 175, 55, 0.3);
+}
+
+.glass-pastel-yellow {
+  background: rgba(255, 248, 220, 0.94);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(224, 159, 62, 0.45);
+}
+
+.glass-amethyst {
+  background: rgba(92, 45, 78, 0.82);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(216, 164, 191, 0.38);
+}
+
+/* Shimmer, Glows and Badges */
+.gold-shimmer-text {
+  background: linear-gradient(90deg, #F4E8C1 0%, #D4AF37 35%, #FFF3B0 55%, #F4E8C1 100%);
+  background-size: 200% auto;
+  color: transparent;
+  -webkit-background-clip: text;
+  background-clip: text;
+  animation: shimmer 4s linear infinite;
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: 0% 50%;
+  }
+  100% {
+    background-position: 200% 50%;
+  }
+}
+
+.shadow-gold-glow {
+  box-shadow: 0 0 25px rgba(212, 175, 55, 0.35);
+}
+
+.shadow-amethyst-glow {
+  box-shadow: 0 0 30px rgba(216, 164, 191, 0.28);
+}
+
+.shadow-scarlet-depth {
+  box-shadow: 0 16px 40px rgba(20, 4, 7, 0.6);
+}
+
+/* Luxury Interactive Buttons */
+.btn-royal-gold {
+  background: linear-gradient(135deg, #D4AF37 0%, #E09F3E 100%);
+  color: #2D080E;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+  box-shadow: 0 4px 20px rgba(212, 175, 55, 0.35);
+}
+
+.btn-royal-gold:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 30px rgba(212, 175, 55, 0.55);
+  background: linear-gradient(135deg, #FFF3B0 0%, #D4AF37 100%);
+}
+
+.btn-royal-outline {
+  border: 1px solid rgba(212, 175, 55, 0.45);
+  color: #F4E8C1;
+  background: rgba(45, 8, 14, 0.5);
+  backdrop-filter: blur(10px);
+  letter-spacing: 0.16em;
+  transition: all 0.3s ease;
+}
+
+.btn-royal-outline:hover {
+  background: rgba(212, 175, 55, 0.18);
+  border-color: #D4AF37;
+  color: #FFF3B0;
+  transform: translateY(-2px);
+}
+
+/* Gentle floating keyframes */
+@keyframes floatSlow {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-15px) rotate(3deg);
+  }
+}
+
+@keyframes floatMedium {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-10px) rotate(-4deg);
+  }
+}
+
+.animate-float-slow {
+  animation: floatSlow 7s ease-in-out infinite;
+}
+
+.animate-float-medium {
+  animation: floatMedium 5s ease-in-out infinite;
+}
+
+/* Hide scrollbar utility */
+.scrollbar-none::-webkit-scrollbar {
+  display: none;
+}
+.scrollbar-none {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
