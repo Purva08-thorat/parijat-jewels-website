@@ -1,0 +1,7 @@
+Upload this entire folder to your GitHub repository.
+
+Files:
+- README.md
+- Parijat-Jewels-Website-Demo.mp4
+
+The README already links to the demo video using the correct relative path.
